@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Statut : NON validé sur la chaudière.** La lecture de `0x6300` est
@@ -173,7 +173,7 @@ Journaux (niveau INFO, sauf trames en DEBUG) :
 ## 6. Procédure d'essai sur la chaudière
 
 Configuration :
-[`iot-viessmann-essai-consigne-ecs-v0.6.yaml`](../examples/iot-viessmann-essai-consigne-ecs-v0.6.yaml).
+[`iot-viessmann-essai-consigne-ecs-v0.6.yaml`](../code/examples/iot-viessmann-essai-consigne-ecs-v0.6.yaml).
 C'est la production, avec la consigne renommée, bornée à 50..60, lue toutes
 les 60 s et son état. Toutes les autorisations sont à `false`.
 

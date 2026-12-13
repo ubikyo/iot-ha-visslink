@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Statut : NON validé sur la chaudière.** Les quatre consignes sont lues
@@ -231,7 +231,7 @@ sont allouées seulement pour les consignes déclarées.
 ## 5. Procédure d'essai sur la chaudière
 
 Configuration :
-[`iot-viessmann-essai-chauffage-v0.7.yaml`](../examples/iot-viessmann-essai-chauffage-v0.7.yaml).
+[`iot-viessmann-essai-chauffage-v0.7.yaml`](../code/examples/iot-viessmann-essai-chauffage-v0.7.yaml).
 Toutes les autorisations sont à `false`. Noter **sur papier** les quatre
 consignes affichées par le panneau avant de commencer.
 

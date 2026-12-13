@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Statut : NON prêt pour la production.** Le code est implémenté, testé en
@@ -72,9 +72,9 @@ IDLE ─start─► READ_CLOCK ─► READ_BLOCK ─► BACKUP_PENDING ─► WR
 | `components/visslink/visslink.h/.cpp` | `enable_schedule_writes` ; lecture ponctuelle prioritaire ; écriture de bloc revérifiée avant émission ; `text_sensor` `type: vito_clock` |
 | `components/visslink/__init__.py`, `text_sensor.py` | option `enable_schedule_writes` (exige `enable_writes`) ; `type: vito_clock` |
 | `components/visslink_boost/` (nouveau) | colle ESPHome : bouton, durée, états, flash |
-| `examples/iot-viessmann.yaml` | v0.5 : horloge en lecture, bouclage déclaré **inactif** |
-| `tests/cpp/test_boost.cpp` (nouveau), `test_kw_write.cpp`, `test_simulation.cpp`, `sim.h` | tests unitaires et simulations |
-| `tests/test_esphome_config.py`, `tests/fixtures/iot-viessmann-v0.4.1.yaml`, `Makefile` | validation YAML, compatibilité v0.4.1 |
+| `code/examples/iot-viessmann.yaml` | v0.5 : horloge en lecture, bouclage déclaré **inactif** |
+| `code/tests/cpp/test_boost.cpp` (nouveau), `test_kw_write.cpp`, `test_simulation.cpp`, `sim.h` | tests unitaires et simulations |
+| `code/tests/test_esphome_config.py`, `code/tests/fixtures/iot-viessmann-v0.4.1.yaml`, `Makefile` | validation YAML, compatibilité v0.4.1 |
 
 Les chemins A1, M2 et consignes ne sont pas modifiés. Ils ne font que
 partager l'arbitre (une écriture à la fois).
@@ -334,7 +334,7 @@ jamais, et cette étude ne change rien à cette règle.
 En production, `0x0846` reste à 60 s (en commentaire), soit ±60 s : trop
 grossier pour juger une durée de 10 min. Pour la phase 2 (§ 8), la
 configuration
-[`iot-viessmann-essai-bouclage-v0.5.2.yaml`](../examples/iot-viessmann-essai-bouclage-v0.5.2.yaml)
+[`iot-viessmann-essai-bouclage-v0.5.2.yaml`](../code/examples/iot-viessmann-essai-bouclage-v0.5.2.yaml)
 lit `0x0846` toutes les **15 s** (lecture seule, +3 lectures/min) et ajoute
 l'entité « Restauration en cours ». Comparer dans l'historique Home
 Assistant « Plage temporaire en cours » et « TEST — Bouclage ECS brut ».
@@ -372,7 +372,7 @@ déclare plus ces options. Pour restreindre :
 - `validated_days: [sunday]` le limite à certains jours ;
 - `validated_days: []` le désactive.
 
-[`iot-viessmann-ecritures-autorisees.yaml`](../examples/iot-viessmann-ecritures-autorisees.yaml)
+[`iot-viessmann-ecritures-autorisees.yaml`](../code/examples/iot-viessmann-ecritures-autorisees.yaml)
 ajoute les entités de suivi décrites ci-dessous.
 
 Rien n'est retiré dans le composant :
@@ -529,7 +529,7 @@ et `validated_days: []`. Aucune écriture n'est possible dans cet état.
    date)` : convention du jour différente, **arrêt**, analyser la trame
    brute.
 2. **Correspondance des jours** : avec le diagnostic
-   `examples/iot-viessmann-diagnostic-bouclage.yaml` (§ 5.3 de
+   `code/examples/iot-viessmann-diagnostic-bouclage.yaml` (§ 5.3 de
    `docs/etude-bouclage-ecs.md`), modifier depuis le panneau une plage d'un
    seul jour et vérifier que seul son bloc change. Recommencer pour chaque
    jour à valider (au minimum les jours d'utilisation prévus).
@@ -557,7 +557,7 @@ validé en phase 1.
 Déroulement :
 
 1. Configuration d'essai : partir de
-   `examples/iot-viessmann-essai-bouclage-v0.5.2.yaml` (`0x0846` à 15 s,
+   `code/examples/iot-viessmann-essai-bouclage-v0.5.2.yaml` (`0x0846` à 15 s,
    écritures désactivées dans le fichier) et mettre à la main
    `enable_writes: true`, `enable_schedule_writes: true`,
    `validated_days: [<jour validé>]`, les autres options d'écriture à

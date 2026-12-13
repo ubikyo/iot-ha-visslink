@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 Installation de référence : Vitocrossal 300 CU03, Vitotronic 300 KW3,
@@ -54,7 +54,7 @@ Règles appliquées tant qu'un registre est expérimental :
 
 ### Configuration
 
-[`examples/iot-viessmann-diagnostic.yaml`](../examples/iot-viessmann-diagnostic.yaml)
+[`code/examples/iot-viessmann-diagnostic.yaml`](../code/examples/iot-viessmann-diagnostic.yaml)
 reprend la configuration de production v0.2.1 **sans aucune modification** :
 même nœud, mêmes Wi-Fi, API, OTA, UART, registres et programmations. Elle y
 ajoute six capteurs `TEST — …` en `entity_category: diagnostic`. Un test
@@ -65,7 +65,7 @@ Le composant n'a pas été modifié : `sensor` avec `data_type: uint8` ou `int16
 publie déjà la valeur brute, et chaque lecture est journalisée.
 
 Flasher ce fichier **remplace** le firmware de production (même nom de nœud).
-Au retour à `examples/iot-viessmann.yaml`, supprimer dans Home Assistant les
+Au retour à `code/examples/iot-viessmann.yaml`, supprimer dans Home Assistant les
 six entités TEST devenues orphelines.
 
 ### Ce que montrent les journaux
@@ -86,7 +86,7 @@ Les journaux ne sont **pas conservés** par l'ESP ni par Home Assistant. Pour
 une observation de plusieurs jours, les enregistrer depuis un PC :
 
 ```sh
-esphome logs examples/iot-viessmann-diagnostic.yaml | tee visslink-diag.log
+esphome logs code/examples/iot-viessmann-diagnostic.yaml | tee visslink-diag.log
 ```
 
 Les valeurs des entités TEST, elles, sont historisées par Home Assistant (graphe

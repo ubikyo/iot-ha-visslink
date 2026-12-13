@@ -29,4 +29,13 @@ __pycache__/
 .ruff_cache/
 
 # Tests C++
-tests/cpp/build/
+code/tests/cpp/build/
+
+# KiCad (pcb/)
+fp-info-cache
+*-backups/
+*.kicad_prl
+*.lck
+# Freerouting (64 Mo, à télécharger : voir pcb/README.md)
+pcb/tools/freerouting/
+pcb/drc.txt

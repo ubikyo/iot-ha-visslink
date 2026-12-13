@@ -1,0 +1,4315 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ff959b2a-f28d-4b04-98ef-d1793353aa5b")
+	(paper "A3")
+	(title_block
+		(title "Tête Optolink Viessmann - ESP-12S USB-C")
+		(date "2026-11-20")
+		(rev "1.0")
+		(company "Viessmann Optolink ESPHome"))
+	(lib_symbols
+		(symbol "Connector:USB_C_Receptacle_PowerOnly_6P"
+			(pin_names
+				(offset 1.016))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify bottom)))
+			(property "Value" "USB_C_Receptacle_PowerOnly_6P"
+				(at 0 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify bottom)))
+			(property "Footprint" ""
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "USB Power-Only 6P Type-C Receptacle connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "usb universal serial bus type-C power-only charging-only 6P 6C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "USB*C*Receptacle*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "USB_C_Receptacle_PowerOnly_6P_0_0"
+				(rectangle
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start 10.16 -4.826)
+					(end 9.144 -5.334)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start 10.16 -7.366)
+					(end 9.144 -7.874)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "USB_C_Receptacle_PowerOnly_6P_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(polyline
+					(pts
+						(xy -8.89 -1.27)
+						(xy -8.89 6.35))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -7.62 -1.27)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline)))
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline)))
+				(arc
+					(start -8.89 6.35)
+					(mid -6.985 8.2467)
+					(end -5.08 6.35)
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start -5.08 -1.27)
+					(mid -6.985 -3.1667)
+					(end -8.89 -1.27)
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline)))
+				(polyline
+					(pts
+						(xy -5.08 6.35)
+						(xy -5.08 -1.27))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center -2.54 3.683)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline)))
+				(polyline
+					(pts
+						(xy -1.27 6.858)
+						(xy 0 9.398)
+						(xy 1.27 6.858)
+						(xy -1.27 6.858))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline)))
+				(polyline
+					(pts
+						(xy 0 0.508)
+						(xy 2.54 3.048)
+						(xy 2.54 4.318))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 -0.762)
+						(xy -2.54 1.778)
+						(xy -2.54 3.048))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 -3.302)
+						(xy 0 6.858))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 0 -3.302)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(rectangle
+					(start 1.905 4.318)
+					(end 3.175 5.588)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type outline))))
+			(symbol "USB_C_Receptacle_PowerOnly_6P_1_1"
+				(pin passive line
+					(at -7.62 -17.78 90)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:VBUS"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Regulator_Linear:ME6211C33M5"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -4.572 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "ME6211C33M5"
+				(at 10.16 8.636 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at -0.508 -13.462 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_MICRONE-Nanjing-Micro-One-Elec-ME6211C33R5G_C235316.pdf"
+				(at 0.254 -17.018 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "500mA low dropout linear regulator, shutdown pin, 6.5V max input voltage, 3.3V fixed positive output, SOT-23-5"
+				(at 1.778 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "ME6211C33M5_1_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "V_{IN}"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "CE"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "V_{SS}"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "V_{OUT}"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0.254))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Optolink:ESP-12S"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -12.7 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "ESP-12S"
+				(at 12.7 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify right)))
+			(property "Footprint" "Optolink:ESP-12S"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "https://docs.ai-thinker.com/_media/esp-12s_specification_v1.0.pdf"
+				(at -8.89 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Module Wi-Fi Ai-Thinker ESP-12S (ESP8266), résistances de rappel EN/RST/GPIO0/GPIO2/GPIO15 intégrées"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "802.11 Wi-Fi"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "ESP?12*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "ESP-12S_0_1"
+				(rectangle
+					(start -12.7 17.78)
+					(end 12.7 -15.24)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background))))
+			(symbol "ESP-12S_1_1"
+				(pin input line
+					(at -15.24 15.24 0)
+					(length 2.54)
+					(name "~{RST}"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -15.24 10.16 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -15.24 5.08 0)
+					(length 2.54)
+					(name "ADC"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at 0 20.32 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 15.24 180)
+					(length 2.54)
+					(name "GPIO0"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 12.7 180)
+					(length 2.54)
+					(name "GPIO1/TXD"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 10.16 180)
+					(length 2.54)
+					(name "GPIO2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 2.54)
+					(name "GPIO3/RXD"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 5.08 180)
+					(length 2.54)
+					(name "GPIO4"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 2.54)
+					(name "GPIO5"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "GPIO12"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "GPIO13"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 2.54)
+					(name "GPIO14"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 2.54)
+					(name "GPIO15"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 2.54)
+					(name "GPIO16"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762)
+						(xy -4.572 -2.286)
+						(xy -3.81 -2.286)
+						(xy -4.572 -2.286)
+						(xy -4.572 -1.524))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.778 -0.762)
+						(xy -3.302 -2.286)
+						(xy -2.54 -2.286)
+						(xy -3.302 -2.286)
+						(xy -3.302 -1.524))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.27 0)
+						(xy 1.27 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.27 -1.27)
+						(xy -1.27 1.27))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.27 -1.27)
+						(xy 1.27 1.27)
+						(xy -1.27 0)
+						(xy 1.27 -1.27))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:Q_Photo_NPN"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "Q_Photo_NPN"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "NPN phototransistor, collector/emitter"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "phototransistor NPN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Q_Photo_NPN_0_1"
+				(polyline
+					(pts
+						(xy -3.81 3.175)
+						(xy -1.905 1.27)
+						(xy -1.905 1.905))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -3.175 4.445)
+						(xy -1.27 2.54)
+						(xy -1.27 3.175))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.905 1.27)
+						(xy -2.54 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.27 2.54)
+						(xy -1.905 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 1.905)
+						(xy 0.635 -1.905)
+						(xy 0.635 -1.905))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 0.635)
+						(xy 2.54 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 -0.635)
+						(xy 2.54 -2.54)
+						(xy 2.54 -2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.27 -1.778)
+						(xy 1.778 -1.27)
+						(xy 2.286 -2.286)
+						(xy 1.27 -1.778)
+						(xy 1.27 -1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline))))
+			(symbol "Q_Photo_NPN_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(embedded_fonts no)))
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_PowerOnly_6P")
+		(at 39.37 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5cd12d77-4c04-4091-8bb1-ad9690272f0d")
+		(property "Reference" "J1"
+			(at 39.37 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify bottom)))
+		(property "Value" "USB-C 6P (GCT USB4135-GF-A)"
+			(at 39.37 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify bottom)))
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal"
+			(at 39.37 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 39.37 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C5438410"
+			(at 39.37 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "S1"
+			(uuid "c4431513-0a7b-48ba-8065-e2901cf502d1"))
+		(pin "A12"
+			(uuid "2a45cde5-6800-411d-aa0c-62556c17f883"))
+		(pin "B12"
+			(uuid "27296965-3268-4cea-bf38-61a327645c29"))
+		(pin "A9"
+			(uuid "7b459638-c70a-4b4e-96cf-aae795ef5c1f"))
+		(pin "B9"
+			(uuid "cc9b6a75-3d4c-45e5-80de-09379675ddb0"))
+		(pin "A5"
+			(uuid "bf9bbcc3-52f0-4a31-bd41-2bae5be1ec8f"))
+		(pin "B5"
+			(uuid "6d749377-fdf5-44ec-b4e8-ed9a995257e8"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "J1")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 31.75 97.79)
+			(xy 31.75 100.33))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e0d22af5-e1ea-4b24-9b1c-0f2387172198"))
+	(symbol
+		(lib_id "power:GND")
+		(at 31.75 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "12130a5a-89a6-41e2-b966-7ff472e0af59")
+		(property "Reference" "#PWR001"
+			(at 31.75 103.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 31.75 103.83 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 31.75 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 31.75 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7894e7ab-3eb7-4225-bff1-2545c56b8248"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR001")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 39.37 97.79)
+			(xy 39.37 100.33))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d63a07d4-0458-41f1-9d14-7d0c9fa61b2e"))
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ab2b231e-0819-4328-9e72-a20239e9ef80")
+		(property "Reference" "#PWR002"
+			(at 39.37 103.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 39.37 103.83 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 39.37 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 39.37 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7ef38be3-cef8-449d-b599-09d4d9b07b50"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR002")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 54.61 72.39)
+			(xy 57.15 72.39))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "91c60436-cc1a-485a-be47-376e84c94324"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 57.15 72.39 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "02fee8f8-d08a-4abe-ab58-6bb3fb066f20")
+		(property "Reference" "#PWR003"
+			(at 57.15 75.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "VBUS"
+			(at 57.15 68.89 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 57.15 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 57.15 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "d7b88a17-1387-4a8a-8eeb-9de3a4c8b0b3"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR003")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 54.61 85.09)
+			(xy 57.15 85.09))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c34ead1f-9542-4122-91ec-4191320985a6"))
+	(label "CC1"
+		(at 57.15 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "aeb9cc3d-ba60-4e96-959b-c74f6bff40b7"))
+	(wire
+		(pts
+			(xy 54.61 87.63)
+			(xy 57.15 87.63))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ea9e951e-30d5-4d25-930f-d056af783827"))
+	(label "CC2"
+		(at 57.15 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "1fdcac88-e586-49d5-b1e7-2c92788a8eb8"))
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "860adca9-1c90-4ce7-8bb8-c45144c4621d")
+		(property "Reference" "R1"
+			(at 76.96 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "5.1k"
+			(at 74.93 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 74.93 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 74.93 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C23186"
+			(at 74.93 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "27d192a6-4c55-41d5-b4ed-709904b97ec6"))
+		(pin "2"
+			(uuid "ceeccf1c-4fc4-4045-9d3d-b1108585e786"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R1")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 74.93 71.12)
+			(xy 74.93 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "65fd0ef7-a001-4495-95e6-9edcfce00257"))
+	(label "CC1"
+		(at 74.93 68.58 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "a60bd2dc-f492-446b-bbfb-c3ae37d53437"))
+	(wire
+		(pts
+			(xy 74.93 78.74)
+			(xy 74.93 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1866b184-6461-4374-ba49-d5ad39322d36"))
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "530f8660-174c-41eb-b7d6-f05add95d175")
+		(property "Reference" "#PWR004"
+			(at 74.93 84.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 74.93 84.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 74.93 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 74.93 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "9f066ef8-d3cc-4a17-a368-5e1908ee141e"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR004")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:R")
+		(at 85.09 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce8d104b-f352-4b86-87c9-c4979cbd2be8")
+		(property "Reference" "R2"
+			(at 87.12 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "5.1k"
+			(at 85.09 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 85.09 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 85.09 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C23186"
+			(at 85.09 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "20e76235-0145-4491-a636-1fbc51187025"))
+		(pin "2"
+			(uuid "4a9856d6-d716-4ff0-9a83-26f125219e87"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R2")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 85.09 71.12)
+			(xy 85.09 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a1243c53-1346-4c9c-8f79-5cc87bbc81af"))
+	(label "CC2"
+		(at 85.09 68.58 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "35e62038-f839-49f8-b67d-8a1f89211168"))
+	(wire
+		(pts
+			(xy 85.09 78.74)
+			(xy 85.09 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "dc94089b-34a0-4497-b06d-2e47d84816cd"))
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c32b9f1b-77e9-4dac-a2ac-4be6d23d2b6d")
+		(property "Reference" "#PWR005"
+			(at 85.09 84.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 85.09 84.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 85.09 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 85.09 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e755fa08-2a48-4e5f-b73f-6382d0ff2ffe"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR005")
+					(unit 1)))))
+	(symbol
+		(lib_id "Regulator_Linear:ME6211C33M5")
+		(at 59.69 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16cc7405-3eb1-4ea9-96f0-3a3ee6e71873")
+		(property "Reference" "U2"
+			(at 55.12 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "ME6211C33M5G"
+			(at 69.85 120.9 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 59.69 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 59.69 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C82942"
+			(at 59.69 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "2d82bd20-9231-4393-aa74-9b0de4d9e56a"))
+		(pin "3"
+			(uuid "30aeb5a6-f312-4900-8bb3-be9a2dd603ae"))
+		(pin "2"
+			(uuid "a3f60ae2-ed94-4581-9b62-29fcdeeb8a7f"))
+		(pin "4"
+			(uuid "a646cf0b-3749-4d26-998c-a2ec26ea6dbe"))
+		(pin "5"
+			(uuid "1f3e83af-a3da-4d51-9c57-c4dc915aabe6"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "U2")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 52.07 127)
+			(xy 49.53 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "07c529a9-ece8-4fd6-ba79-a8e080ac1ef7"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 49.53 127 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e2cf0bb5-8a34-449e-8778-de0a99baaf59")
+		(property "Reference" "#PWR006"
+			(at 49.53 130 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "VBUS"
+			(at 49.53 123.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 49.53 127 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 49.53 127 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7cac50bd-b517-4eee-9edf-78b769446994"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR006")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 52.07 129.54)
+			(xy 49.53 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8ae74d23-d159-4c17-8d21-d491743cfd01"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 49.53 129.54 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a2fdf2b5-8cb4-40af-a044-f980247688a4")
+		(property "Reference" "#PWR007"
+			(at 49.53 132.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "VBUS"
+			(at 49.53 126.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 49.53 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 49.53 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7c15665a-086a-43ce-9a6e-1ac8512a129f"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR007")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 59.69 137.16)
+			(xy 59.69 139.7))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c9834274-f423-4bb7-b3ad-acfef6954f1e"))
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5588a29d-27fa-460e-8b2c-7e48a2fd2149")
+		(property "Reference" "#PWR008"
+			(at 59.69 142.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 59.69 143.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 59.69 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 59.69 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3ff2381c-863e-48ab-928c-de40b825c559"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR008")
+					(unit 1)))))
+	(no_connect
+		(at 64.77 129.54)
+		(uuid "b2551ad6-2e18-4842-8cb1-52c2d099a787"))
+	(wire
+		(pts
+			(xy 67.31 127)
+			(xy 69.85 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "747c7f29-a023-4a56-a5c2-94589c9c00c0"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 69.85 127 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cd97978c-35a5-4d48-aade-4fcacaa813e0")
+		(property "Reference" "#PWR009"
+			(at 69.85 130 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 69.85 123.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 69.85 127 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 69.85 127 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "516391b5-490f-46b7-8ac6-6e41f905a07f"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR009")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:C")
+		(at 35.56 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0862fc04-8eb1-4b64-895d-0d53cf312099")
+		(property "Reference" "C1"
+			(at 36.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "10u"
+			(at 36.2 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 35.56 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 35.56 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C15850"
+			(at 35.56 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "634bad44-8cb7-4d6b-b9c3-bde303a7085c"))
+		(pin "2"
+			(uuid "3fdc6144-3a1e-41e3-864a-2f0a92fed970"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "C1")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 35.56 130.81)
+			(xy 35.56 128.27))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a16b4579-f451-42ba-a7ca-d73bd6906f0c"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 35.56 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3c2d1b74-e0bd-47b8-a243-23c12860a44b")
+		(property "Reference" "#PWR010"
+			(at 35.56 131.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "VBUS"
+			(at 35.56 124.77 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 35.56 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 35.56 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "11551471-c085-4b53-971b-eede06cbdbb0"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR010")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 35.56 138.43)
+			(xy 35.56 140.97))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d8f673f3-cc41-413a-8f47-8dbd9668e948"))
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "880fa896-8a28-4bfa-8796-656a6e7279db")
+		(property "Reference" "#PWR011"
+			(at 35.56 143.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 35.56 144.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 35.56 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 35.56 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "568a0e8d-ee45-4bab-af54-092b43fa3c18"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR011")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:C")
+		(at 95.25 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d514b030-1245-4403-88af-0eb65fa84bab")
+		(property "Reference" "C2"
+			(at 95.89 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "10u"
+			(at 95.89 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C15850"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "c6868640-bc8c-4032-8a6f-3dbe52ee6624"))
+		(pin "2"
+			(uuid "8e847742-076f-4a72-ab15-498c6999e6b3"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "C2")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 95.25 130.81)
+			(xy 95.25 128.27))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "672f6d79-1458-410d-8799-a85574e79aaf"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 95.25 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b4ebea72-b82d-44b1-8ded-9adc3256a263")
+		(property "Reference" "#PWR012"
+			(at 95.25 131.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 95.25 124.77 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 95.25 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 95.25 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "400b3e3f-68d4-4e6e-9bdd-f908ff744422"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR012")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 95.25 138.43)
+			(xy 95.25 140.97))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c3e404e3-9c32-4d77-a18b-f6dbc95e7fae"))
+	(symbol
+		(lib_id "power:GND")
+		(at 95.25 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6f537333-28d8-4ef4-9dd6-276c778fb5a8")
+		(property "Reference" "#PWR013"
+			(at 95.25 143.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 95.25 144.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 95.25 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 95.25 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e16eec75-d7fb-413d-bd0c-86dc691b7205"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR013")
+					(unit 1)))))
+	(symbol
+		(lib_id "Optolink:ESP-12S")
+		(at 190.5 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "147f6c6d-94ff-4165-8579-07e907857e12")
+		(property "Reference" "U1"
+			(at 177.8 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "ESP-12S"
+			(at 203.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" "Optolink:ESP-12S"
+			(at 190.5 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 190.5 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C82898"
+			(at 190.5 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "afbf8340-d377-43b1-819f-8c908311c24a"))
+		(pin "3"
+			(uuid "552e64af-a286-4226-96b8-77756c8a2542"))
+		(pin "2"
+			(uuid "369b87ca-560b-4c50-ba5a-7aa1a83ff2a6"))
+		(pin "8"
+			(uuid "c5340016-0051-4cd1-b056-e6e831eb10fd"))
+		(pin "9"
+			(uuid "180c5cf0-8f37-460c-91a3-9b641bb58a46"))
+		(pin "12"
+			(uuid "558ce434-09e7-4b4a-ab13-d93537464b54"))
+		(pin "16"
+			(uuid "c90ed375-c434-4dc6-b1df-45020e294c6f"))
+		(pin "11"
+			(uuid "e5767940-4fa9-49ca-80e9-1ae39ee35c24"))
+		(pin "15"
+			(uuid "3128f4fe-4c44-466c-8f4f-f46bb394d6b2"))
+		(pin "13"
+			(uuid "9e852eee-3000-47d1-b391-9f44217a93e6"))
+		(pin "14"
+			(uuid "2255e51b-b2f3-4f07-b6d1-dd394046400b"))
+		(pin "6"
+			(uuid "39913046-151c-476a-813b-804b9a38bf11"))
+		(pin "7"
+			(uuid "c82560b9-6747-4402-b6dd-abc3d0c04424"))
+		(pin "5"
+			(uuid "d44da63f-4ea2-4194-8577-4f2927315d68"))
+		(pin "10"
+			(uuid "d36423a7-7d30-4f32-98e0-d1658c7da308"))
+		(pin "4"
+			(uuid "d0ed17c4-fa61-42da-888c-ff4feacc548b"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "U1")
+					(unit 1)))))
+	(no_connect
+		(at 175.26 69.85)
+		(uuid "2c41fba9-1e70-4a01-9af9-0b86a55733d9"))
+	(wire
+		(pts
+			(xy 175.26 74.93)
+			(xy 172.72 74.93))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0e9a2443-7dfe-48df-85ed-e93304268b8c"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 172.72 74.93 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1b4a9afa-79ab-4bce-a86f-51c05e0d4487")
+		(property "Reference" "#PWR014"
+			(at 172.72 77.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 172.72 71.43 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 172.72 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 172.72 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "23a14646-0994-4584-9ae5-1843405ca46e"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR014")
+					(unit 1)))))
+	(no_connect
+		(at 175.26 80.01)
+		(uuid "6047cac9-5c3f-4809-8b0c-92b3f67945c3"))
+	(wire
+		(pts
+			(xy 190.5 64.77)
+			(xy 190.5 62.23))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4f45fdea-77e2-45dd-bd6d-1a7466236f53"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 190.5 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "02691be2-d63c-4487-8325-97d90fd546ef")
+		(property "Reference" "#PWR015"
+			(at 190.5 65.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 190.5 58.73 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 190.5 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 190.5 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3c91012d-a653-4874-bc09-4b19b03074e2"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR015")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 190.5 102.87)
+			(xy 190.5 105.41))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4637bcb8-20a9-4cc9-93b4-4095a4697774"))
+	(symbol
+		(lib_id "power:GND")
+		(at 190.5 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "34ec7524-fa5e-453e-9acb-6845a1312a15")
+		(property "Reference" "#PWR016"
+			(at 190.5 108.41 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 190.5 108.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 190.5 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 190.5 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "372e743d-35ba-48ee-a36a-c231d8725c31"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR016")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 205.74 69.85)
+			(xy 208.28 69.85))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "23edc2b8-b365-40ce-b3e7-41b1396ae6d5"))
+	(label "GPIO0"
+		(at 208.28 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "675e5f6d-136b-4bef-ad4f-549d04ce0ab6"))
+	(wire
+		(pts
+			(xy 205.74 72.39)
+			(xy 208.28 72.39))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3f731e08-5061-4cd7-828e-f2a4f1f4fc1c"))
+	(label "OPT_TX"
+		(at 208.28 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "20ba3c7a-855a-46af-b518-b6d0db70d115"))
+	(wire
+		(pts
+			(xy 205.74 74.93)
+			(xy 208.28 74.93))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "866ae274-3560-4b38-8faf-551c55fad1f4"))
+	(label "GPIO2"
+		(at 208.28 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "6e4b47c3-9495-4510-aba0-ea457d059deb"))
+	(wire
+		(pts
+			(xy 205.74 77.47)
+			(xy 208.28 77.47))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f26dbaa3-428b-4d45-8dff-009eddc74c1f"))
+	(label "OPT_RX"
+		(at 208.28 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "418f4d4c-dfdc-4e68-a688-8f053037e5d3"))
+	(no_connect
+		(at 205.74 80.01)
+		(uuid "f7671004-fd5e-49dd-ada4-b76ef57bcd57"))
+	(no_connect
+		(at 205.74 82.55)
+		(uuid "1c5a6854-afa8-415e-b6bf-b746f07632da"))
+	(wire
+		(pts
+			(xy 205.74 85.09)
+			(xy 208.28 85.09))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "dbe95842-7866-4cb1-91d2-33cc6cf17280"))
+	(label "LED_R"
+		(at 208.28 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "cdeb7e62-d59c-450c-9467-8535c63874c2"))
+	(no_connect
+		(at 205.74 87.63)
+		(uuid "fe643807-6279-4d5c-8f50-3d3b5699cf24"))
+	(wire
+		(pts
+			(xy 205.74 90.17)
+			(xy 208.28 90.17))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7346a1a7-e598-41ec-bb6f-df215bcb3a2e"))
+	(label "LED_G"
+		(at 208.28 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "491244e8-5810-46c3-ba97-afb08f62b2a6"))
+	(wire
+		(pts
+			(xy 205.74 92.71)
+			(xy 208.28 92.71))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "98331c9d-bd7d-4f1d-a550-2cc8543d1a3b"))
+	(label "GPIO15"
+		(at 208.28 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "25c0cec8-a7bb-4ecb-9323-5161dc2420ea"))
+	(no_connect
+		(at 205.74 95.25)
+		(uuid "ab8e7242-f036-45a0-8a22-176def69ae4f"))
+	(symbol
+		(lib_id "Device:R")
+		(at 245.11 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "293ac0e0-b4f4-4631-82cc-6c1247b69b48")
+		(property "Reference" "R7"
+			(at 247.14 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k (DNP)"
+			(at 245.11 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 245.11 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 245.11 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C25804"
+			(at 245.11 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "d993fb25-7bdb-4164-bb3b-85a41572f823"))
+		(pin "2"
+			(uuid "80c96b33-a284-4ffe-8c5d-c9c895c18f46"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R7")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 245.11 45.72)
+			(xy 245.11 43.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0ac82c30-cae5-4cfa-bd75-67acc3423cb1"))
+	(label "GPIO15"
+		(at 245.11 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "cb9fb3b2-5249-4192-b550-2912087dd8ae"))
+	(wire
+		(pts
+			(xy 245.11 53.34)
+			(xy 245.11 55.88))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3f005e29-04a5-41f4-98a1-bb6d396381ce"))
+	(symbol
+		(lib_id "power:GND")
+		(at 245.11 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1d563382-b477-478b-86e8-1f27778cd640")
+		(property "Reference" "#PWR017"
+			(at 245.11 58.88 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 245.11 59.38 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 245.11 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 245.11 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3ccffb3a-6be3-4d94-a81b-39e785642208"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR017")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:R")
+		(at 255.27 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "5f217a54-de88-4515-9547-16848d851ece")
+		(property "Reference" "R8"
+			(at 257.3 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k (DNP)"
+			(at 255.27 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 255.27 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 255.27 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C25804"
+			(at 255.27 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7b645808-6706-4f96-9cbb-d6e983b12739"))
+		(pin "2"
+			(uuid "d511d01e-0a09-4178-9dec-dafdf076bb6a"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R8")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 255.27 45.72)
+			(xy 255.27 43.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9280f379-a724-43ca-a89f-f76d6daf72e6"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 255.27 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e5fa0e50-74bf-4d5c-9427-a1820ed94aed")
+		(property "Reference" "#PWR018"
+			(at 255.27 46.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 255.27 39.68 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 255.27 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 255.27 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "35ceac83-5546-4ccc-ae80-0396e08d8d77"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR018")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 255.27 53.34)
+			(xy 255.27 55.88))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "cc780d08-10d9-46da-a477-e79af96ba0de"))
+	(label "GPIO2"
+		(at 255.27 55.88 270)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "b015cbf0-8ffa-4f1c-b502-da8ad4d61e4d"))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 149.86 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "7400d983-a593-41cb-b046-33f60f7bcb77")
+		(property "Reference" "J2"
+			(at 149.86 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "FLASH (DNP)"
+			(at 149.86 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 149.86 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 149.86 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "4bc99022-693b-48e8-832f-b9f283553a2b"))
+		(pin "2"
+			(uuid "6efb3f25-4b4f-405b-ab54-41780100efc1"))
+		(pin "3"
+			(uuid "298ea207-865d-416d-8fa7-17c7a8db54d9"))
+		(pin "4"
+			(uuid "08b9d4ad-f0cf-4ed3-88b7-b960fcfd1d92"))
+		(pin "5"
+			(uuid "2c40a649-c3db-4464-9081-5d03f80eda93"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "J2")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 144.78 154.94)
+			(xy 142.24 154.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "abb73760-d19f-414f-b7f3-67641fca6adc"))
+	(label "GPIO0"
+		(at 142.24 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "8e36c2ee-5832-4904-b853-d8dc40cbb399"))
+	(wire
+		(pts
+			(xy 144.78 157.48)
+			(xy 142.24 157.48))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "35fdafd2-d1d7-482c-82d7-cfb43871c8c0"))
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 157.48 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "0c94b93f-3408-470a-8947-42d3c79b23a7")
+		(property "Reference" "#PWR019"
+			(at 142.24 160.48 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 142.24 160.98 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 142.24 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 142.24 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "c47c6008-3d57-42af-a4c3-2f5ee841dea1"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR019")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 144.78 160.02)
+			(xy 142.24 160.02))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e383a78f-1ebb-427e-834d-f8e813dc69b0"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 142.24 160.02 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3301819d-d8d0-4f65-934b-c9b4dba90233")
+		(property "Reference" "#PWR020"
+			(at 142.24 163.02 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 142.24 156.52 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 142.24 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 142.24 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "4fcfe764-5109-4af1-a642-67fd7bec17f3"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR020")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 144.78 162.56)
+			(xy 142.24 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "83935a50-5d23-40e2-b8ed-bf45b25afeb7"))
+	(label "OPT_TX"
+		(at 142.24 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "d40a5b16-6275-48ca-8009-2408036b8ef8"))
+	(wire
+		(pts
+			(xy 144.78 165.1)
+			(xy 142.24 165.1))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "afc8de54-76ce-4c83-afc6-0f14d12742b3"))
+	(label "OPT_RX"
+		(at 142.24 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "116f3a4c-a4a0-49a6-bb8b-7afc7f99acd6"))
+	(symbol
+		(lib_id "Device:R")
+		(at 229.87 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84fcbe90-1ee7-418d-8c41-d1129683a936")
+		(property "Reference" "R3"
+			(at 231.9 175.26 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "220"
+			(at 229.87 175.26 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 229.87 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 229.87 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C22962"
+			(at 229.87 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "8d99ec81-13ae-40f0-a7ce-d481c4e67f5e"))
+		(pin "2"
+			(uuid "5aa8e432-0c66-4fcb-a957-2e1373ccee12"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R3")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 229.87 171.45)
+			(xy 229.87 168.91))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b362efa5-516f-4a43-a9d7-dde8fa0febe1"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 229.87 168.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "aa438dc4-3081-402b-b3ea-5b5a578a8961")
+		(property "Reference" "#PWR021"
+			(at 229.87 171.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 229.87 165.41 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 229.87 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 229.87 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e7e87715-e13f-4b89-aaf8-71562aa640f2"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR021")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 229.87 179.07)
+			(xy 229.87 181.61))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6e565ce9-9e20-4ad1-aa36-3225e2fce9d6"))
+	(label "IR_A"
+		(at 229.87 181.61 270)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "8da893a8-cdb8-4cb2-a9f7-523b1b9cb1a2"))
+	(symbol
+		(lib_id "Device:LED")
+		(at 245.11 190.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "938cef9a-6803-4d13-91b5-6f15a6e0fbc7")
+		(property "Reference" "D1"
+			(at 245.11 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "IR26-21C/L110"
+			(at 245.11 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 245.11 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 245.11 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C73929"
+			(at 245.11 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e921a45e-8021-4f67-b7a6-c17d4dbc6680"))
+		(pin "2"
+			(uuid "7eb4b1b9-6d0c-4caa-97b2-20ecea0c20ab"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "D1")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 241.3 190.5)
+			(xy 238.76 190.5))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "749c5ed1-efc2-41c3-94b1-9ea54b3396c8"))
+	(label "OPT_TX"
+		(at 238.76 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "0eb8e9e6-0367-44d3-b792-4fe01efadd10"))
+	(wire
+		(pts
+			(xy 248.92 190.5)
+			(xy 251.46 190.5))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b1b7004c-8499-4071-85a9-22eccb33839b"))
+	(label "IR_A"
+		(at 251.46 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "3320d1c0-c63a-43c2-899c-3c3bba8aa5f9"))
+	(symbol
+		(lib_id "Device:R")
+		(at 289.56 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b46f68d4-59db-4006-a57c-edf418c17536")
+		(property "Reference" "R4"
+			(at 291.59 175.26 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 289.56 175.26 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 289.56 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 289.56 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C25804"
+			(at 289.56 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "5e077c9c-485b-4ed2-9e6b-891d718c2c30"))
+		(pin "2"
+			(uuid "b695b353-7e6a-4964-b323-4598c2aacdb7"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R4")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 289.56 171.45)
+			(xy 289.56 168.91))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d20301d7-6a68-49df-9436-42553cc41fa9"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 289.56 168.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c0de30df-21c5-42a7-8d1b-038409affd03")
+		(property "Reference" "#PWR022"
+			(at 289.56 171.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+3V3"
+			(at 289.56 165.41 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 289.56 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 289.56 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "d26c4ff1-09f8-4303-ab94-b03e37d446a7"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR022")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 289.56 179.07)
+			(xy 289.56 181.61))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c30bd8dd-9a27-4bed-bcff-83bccab8ec4e"))
+	(label "OPT_RX"
+		(at 289.56 181.61 270)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "caf491ea-51dc-4096-bbc3-421445f60a8b"))
+	(symbol
+		(lib_id "Device:Q_Photo_NPN")
+		(at 304.8 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0a607d7-677d-461b-9809-c1ffe5bdb179")
+		(property "Reference" "Q1"
+			(at 309.88 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "PT11-21C/L41"
+			(at 309.88 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 304.8 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 304.8 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C16746"
+			(at 304.8 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "6841e930-7c04-4390-870e-139519c92b9b"))
+		(pin "2"
+			(uuid "309e1493-db21-4c7a-b99d-216f80ba7870"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "Q1")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 307.34 190.5)
+			(xy 307.34 187.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "127fcb6d-99b5-45be-a3eb-bc9d0e7be3ae"))
+	(label "OPT_RX"
+		(at 307.34 187.96 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "15ce7f53-9e4d-44ca-a352-035a54cc340e"))
+	(wire
+		(pts
+			(xy 307.34 200.66)
+			(xy 307.34 203.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a7340e70-1c33-400a-8c35-e070abd6ca7c"))
+	(symbol
+		(lib_id "power:GND")
+		(at 307.34 203.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ed77b761-cf35-4d45-ba57-7944df57cad3")
+		(property "Reference" "#PWR023"
+			(at 307.34 206.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 307.34 206.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 307.34 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 307.34 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "34e0657d-2ff1-4547-a5cc-8ba833173f23"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR023")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:R")
+		(at 350.52 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e024c346-eb69-456c-8ecb-f71e13770a9a")
+		(property "Reference" "R5"
+			(at 352.55 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "150"
+			(at 350.52 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 350.52 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 350.52 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C22808"
+			(at 350.52 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "93dfbdfa-4d40-43aa-8ffc-b0ca33908cf6"))
+		(pin "2"
+			(uuid "0b807d3e-38a1-4171-9db4-032a29323766"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R5")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 350.52 55.88)
+			(xy 350.52 53.34))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "abedda0d-c775-4c5a-9780-3d8a1e31572e"))
+	(label "LED_G"
+		(at 350.52 53.34 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "1ad68cd7-5bf4-4037-90a6-01df1eda88ed"))
+	(wire
+		(pts
+			(xy 350.52 63.5)
+			(xy 350.52 66.04))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "245f4994-df1f-41a6-971c-a4410337c4cf"))
+	(label "LED_G_A"
+		(at 350.52 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "cb1fb49d-35fc-4757-bbc7-eef0ea8c5b32"))
+	(symbol
+		(lib_id "Device:LED")
+		(at 364.49 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2b686f44-0592-4e2c-aafe-6f08f3ebdf8b")
+		(property "Reference" "D2"
+			(at 364.49 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "Verte (KT-0805G)"
+			(at 364.49 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 364.49 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 364.49 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C2297"
+			(at 364.49 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "c5ea1cf1-2f61-4356-89ac-54304b2b71c7"))
+		(pin "2"
+			(uuid "fb36ba95-97fa-473f-8ff6-dde670763a17"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "D2")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 360.68 74.93)
+			(xy 358.14 74.93))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ee8b05e5-735a-4a83-96dd-eb5fac1cc2a5"))
+	(symbol
+		(lib_id "power:GND")
+		(at 358.14 74.93 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4abe0b28-4cd5-4653-b6b7-db30bec82eb6")
+		(property "Reference" "#PWR024"
+			(at 358.14 77.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 358.14 78.43 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 358.14 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 358.14 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3bfa5d03-49a2-452b-97f4-4a845ebf06dc"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR024")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 368.3 74.93)
+			(xy 370.84 74.93))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "37afef8e-8b67-413d-bd06-1314b0b677ab"))
+	(label "LED_G_A"
+		(at 370.84 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "cf706327-8e76-4fd2-bd6f-45f7bd6c560b"))
+	(symbol
+		(lib_id "Device:R")
+		(at 350.52 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac0ea7b2-b4f1-4dfe-9564-39aa158285fe")
+		(property "Reference" "R6"
+			(at 352.55 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "470"
+			(at 350.52 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 350.52 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 350.52 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C23179"
+			(at 350.52 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "b3da370b-a00e-40b2-bda9-8d053f118267"))
+		(pin "2"
+			(uuid "b728b302-fcfc-4875-a652-5745624b23af"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "R6")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 350.52 106.68)
+			(xy 350.52 104.14))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "12599c11-de7d-47b0-b6bd-dcc8058a6f37"))
+	(label "LED_R"
+		(at 350.52 104.14 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "a39f6f5a-3eda-4066-be90-abc24afe8b99"))
+	(wire
+		(pts
+			(xy 350.52 114.3)
+			(xy 350.52 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "60e27077-54e8-455c-bb5a-1041e2f04973"))
+	(label "LED_R_A"
+		(at 350.52 116.84 270)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "a15eb0a4-aedb-4c6e-b3e7-ec2eaaa88e03"))
+	(symbol
+		(lib_id "Device:LED")
+		(at 364.49 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b45abc4-8a84-46d6-8539-53a27a49246f")
+		(property "Reference" "D3"
+			(at 364.49 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "Rouge (NCD0805R1)"
+			(at 364.49 127 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 364.49 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 364.49 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C84256"
+			(at 364.49 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "ba3faf6f-c009-4f38-90da-e7c48a728706"))
+		(pin "2"
+			(uuid "74212baf-9154-42ef-a8a9-52073f02fcfb"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "D3")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 360.68 124.46)
+			(xy 358.14 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "facde3cd-1f4e-4dd8-a845-04eadb085283"))
+	(symbol
+		(lib_id "power:GND")
+		(at 358.14 124.46 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f71a6b52-da33-4381-82c9-f1623e42848a")
+		(property "Reference" "#PWR025"
+			(at 358.14 127.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 358.14 127.96 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 358.14 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 358.14 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "776a5957-bdd6-4a79-964a-68cee41ba180"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR025")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 368.3 124.46)
+			(xy 370.84 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8f853f2f-fd76-405e-8db6-bd4a7d0db518"))
+	(label "LED_R_A"
+		(at 370.84 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "1ac383c2-e7c8-432c-af7b-8f49136dd90b"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 100.33 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c9f81189-1a7f-4a46-9f92-4c14a76fb533")
+		(property "Reference" "#FLG26"
+			(at 100.33 62.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "PWR_FLAG"
+			(at 100.33 56.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 100.33 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 100.33 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "05caf80d-2595-437d-b50b-210b3f64e91a"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#FLG26")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 100.33 59.69)
+			(xy 100.33 62.23))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8712e6ea-f3a9-4d90-a983-34fa4b32e29a"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 100.33 62.23 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1ef4aebe-3001-4ec2-9ba5-0a172fee57ae")
+		(property "Reference" "#PWR027"
+			(at 100.33 65.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "VBUS"
+			(at 100.33 58.73 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 100.33 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 100.33 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "793dbbcf-6b1c-4e12-8c90-a40a6e1e0107"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR027")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 110.49 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4b6e9e3c-382d-441e-9f4a-3cdd52a4107b")
+		(property "Reference" "#FLG28"
+			(at 110.49 62.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "PWR_FLAG"
+			(at 110.49 56.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 110.49 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 110.49 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "1c69fd01-201c-4d8b-8e3c-96c59d47cb49"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#FLG28")
+					(unit 1)))))
+	(wire
+		(pts
+			(xy 110.49 59.69)
+			(xy 110.49 62.23))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f45710fc-f1be-4f1a-94ae-a1c055fbc42f"))
+	(symbol
+		(lib_id "power:GND")
+		(at 110.49 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c8ae04e5-0956-4a96-b1b6-d83c1ebe2991")
+		(property "Reference" "#PWR029"
+			(at 110.49 65.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 110.49 65.73 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 110.49 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 110.49 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "920a164e-58c1-42c3-a432-d8c2cf4e2eb6"))
+		(instances
+			(project "Optolink_ESP12S"
+				(path "/ff959b2a-f28d-4b04-98ef-d1793353aa5b"
+					(reference "#PWR029")
+					(unit 1)))))
+	(text "Alimentation : USB-C 5 V (alimentation seule, connecteur 100 % CMS) -> ME6211 3,3 V"
+		(exclude_from_sim no)
+		(at 20 50 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "68d312d4-2b9c-4641-89d6-9ffa4819d9df"))
+	(text "ESP-12S (ESP8266) : rappels EN/RST/GPIO0/GPIO2/GPIO15 intégrés au module\nR7/R8 non montées (sécurité si un module n'en avait pas)"
+		(exclude_from_sim no)
+		(at 130 25 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "e9cea5e7-a476-4293-baaa-0c41992dd687"))
+	(text "Flash : relier J2-1 (GPIO0) à J2-2 (GND), brancher l'adaptateur USB-série 3,3 V (TX->4, RX->5), flasher, puis OTA.\nNe pas alimenter par J2 et l'USB-C en même temps."
+		(exclude_from_sim no)
+		(at 120 150 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "3a7e674d-5765-4351-af26-ec8afd364ec8"))
+	(text "Optolink émission : TX (GPIO1)\nLED IR allumée quand TX = 0"
+		(exclude_from_sim no)
+		(at 215 160 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "8bf33316-2d89-4be5-b2f3-8ce66e0e8920"))
+	(text "Optolink réception : RX (GPIO3)\nRX = 0 quand le PT reçoit de la lumière"
+		(exclude_from_sim no)
+		(at 275 160 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "dc1a953d-9b22-4c10-a0ab-7eb42e603ae0"))
+	(text "Recopie des LED de la régulation\nD5 = GPIO14 verte, D6 = GPIO12 rouge (actif haut)"
+		(exclude_from_sim no)
+		(at 330 40 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "659a73fc-69d8-4276-b0f3-536a6cee340f"))
+	(text "Faces du PCB : D1 (LED IR) et Q1 (phototransistor) sur la face ARRIÈRE (côté chaudière), en face des LED d'état D3 / D2.\nESPHome : uart tx_pin GPIO1, rx_pin GPIO3, 4800 bauds 8E2 ; logger baud_rate 0."
+		(exclude_from_sim no)
+		(at 20 270 0)
+		(effects
+			(font
+				(size 1.8 1.8))
+			(justify left bottom))
+		(uuid "57a7ffb4-c160-4c0d-8608-d95d367f675d"))
+	(sheet_instances
+		(path "/"
+			(page "1")))
+	(embedded_fonts no))

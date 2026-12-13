@@ -1,0 +1,19 @@
+Repère,Valeur,Empreinte,LCSC,Face,Monté
+C1,10u,C_0805_2012Metric,C15850,avant,JLC
+C2,10u,C_0805_2012Metric,C15850,avant,JLC
+D1,IR26-21C/L110,LED_1206_3216Metric,C73929,arrière (chaudière),main
+D2,Verte (KT-0805G),LED_0805_2012Metric,C2297,avant,JLC
+D3,Rouge (NCD0805R1),LED_0805_2012Metric,C84256,avant,JLC
+J1,USB-C 6P (GCT USB4135-GF-A),USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal,C5438410,avant,JLC
+J2,FLASH (DNP),PinHeader_1x05_P2.54mm_Vertical,,avant,non (DNP)
+Q1,PT11-21C/L41,LED_1206_3216Metric,C16746,arrière (chaudière),main
+R1,5.1k,R_0603_1608Metric,C23186,avant,JLC
+R2,5.1k,R_0603_1608Metric,C23186,avant,JLC
+R3,220,R_0603_1608Metric,C22962,avant,JLC
+R4,10k,R_0603_1608Metric,C25804,avant,JLC
+R5,150,R_0603_1608Metric,C22808,avant,JLC
+R6,470,R_0603_1608Metric,C23179,avant,JLC
+R7,10k (DNP),R_0603_1608Metric,C25804,avant,non (DNP)
+R8,10k (DNP),R_0603_1608Metric,C25804,avant,non (DNP)
+U1,ESP-12S,ESP-12S,C82898,avant,JLC
+U2,ME6211C33M5G,SOT-23-5,C82942,avant,JLC

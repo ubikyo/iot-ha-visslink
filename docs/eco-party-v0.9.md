@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 Statut : **lecture seule**. Aucune commande Éco ou Party n'est implémentée.
@@ -14,7 +14,7 @@ chaudière avant de les implémenter.
 > v0.9.1 : la lecture des six registres est validée sur la KW3 ; les
 > commandes sont livrées, désactivables une par une : `docs/eco-party-v0.9.1.md`.
 
-Exemple : `examples/iot-viessmann-eco-party-v0.9.yaml`. C'est l'exemple
+Exemple : `code/examples/iot-viessmann-eco-party-v0.9.yaml`. C'est l'exemple
 v0.8.1 plus la lecture des consignes Party A1 et M2.
 
 ## 1. Sources consultées

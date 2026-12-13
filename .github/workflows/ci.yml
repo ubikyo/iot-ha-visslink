@@ -18,12 +18,12 @@ jobs:
           sudo apt-get install -y --no-install-recommends cmake ninja-build
           pip install esphome==2026.10.2 pytest ruff
       - name: Lint
-        run: make lint
+        run: make -C code lint
       - name: Unit tests and config validation
-        run: pytest -v
+        run: pytest -v code/tests
       - name: Compile firmware (d1_mini)
         # `make compile` génère des secrets fictifs, uniquement pour la compilation.
-        run: make compile
+        run: make -C code compile
       - name: Validate and compile v0.1 and v0.2 YAML (backward compatibility)
-        # YAML de la v0.1.0 et de la v0.2 inchangés (tests/fixtures).
-        run: make compat
+        # YAML de la v0.1.0 et de la v0.2 inchangés (code/tests/fixtures).
+        run: make -C code compat

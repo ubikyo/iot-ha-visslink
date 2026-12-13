@@ -3,10 +3,10 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
-Statut : mesures **simulées** (chaudière simulée, `tests/cpp`). Aucune n'a été
+Statut : mesures **simulées** (chaudière simulée, `code/tests/cpp`). Aucune n'a été
 faite sur la chaudière. Validé, non commité.
 
 ## Constat
@@ -17,7 +17,7 @@ courant pouvait donc arriver en dernier : jusqu'à 4 à 8 min le dimanche.
 
 ## Mesures sur la configuration v0.5 actuelle
 
-Configuration : `examples/iot-viessmann.yaml` v0.5, soit :
+Configuration : `code/examples/iot-viessmann.yaml` v0.5, soit :
 
 - 4 températures à 60 s, 2 compteurs à 1 h ;
 - brûleur et 4 Éco/Party à 30 s (valeur de la v0.5, 60 s depuis la v0.5.1) ;
@@ -107,4 +107,4 @@ Inchangé :
   fois sur 780 à 2 et 3 s de resynchro, et 719 fois (au lieu de 593) à 4 s.
   Production : voir `registres.md` § 6 (763/780 à 4 s au lieu de 700/780).
 
-Reproduire : `VL_REPORT=1 ./tests/cpp/build/visslink_tests sim_v051_report`.
+Reproduire : `VL_REPORT=1 ./code/tests/cpp/build/visslink_tests sim_v051_report`.

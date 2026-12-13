@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Suite : implémentation expérimentale v0.5 (piste 2), désactivée par
@@ -299,7 +299,7 @@ blanche. Il reste lu en octet brut, pour le diagnostic.
 ### 5.2 Diagnostic en lecture seule des plages `0x2200`
 
 Configuration :
-[`examples/iot-viessmann-diagnostic-bouclage.yaml`](../examples/iot-viessmann-diagnostic-bouclage.yaml),
+[`code/examples/iot-viessmann-diagnostic-bouclage.yaml`](../code/examples/iot-viessmann-diagnostic-bouclage.yaml),
 identique à l'exemple v0.4.1 sauf :
 
 - programmation du bouclage relue toutes les **10 min** (au lieu de 6 h),
@@ -321,7 +321,7 @@ Les journaux DEBUG affichent les trames brutes de chaque bloc
 l'essai :
 
 ```sh
-esphome logs examples/iot-viessmann-diagnostic-bouclage.yaml | tee essai-bouclage.log
+esphome logs code/examples/iot-viessmann-diagnostic-bouclage.yaml | tee essai-bouclage.log
 ```
 
 ### 5.3 Procédure : plage ajoutée depuis le panneau

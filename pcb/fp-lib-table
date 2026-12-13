@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Optolink")(type "KiCad")(uri "${KIPRJMOD}/Optolink.pretty")(options "")(descr "Empreintes projet"))
+)

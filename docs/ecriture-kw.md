@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Statut : aucune écriture n'a été faite sur la chaudière.** Le code
@@ -450,7 +450,7 @@ Prérequis : étapes 1 et 2 du § 10 (valeurs d'origine notées, identifiant
 2. **Configuration** : `enable_writes: true`, `enable_mode_writes: true`,
    **`enable_m2_mode_write: false`**. Garder les deux sélecteurs (double
    relecture, divergence). Ne laisser aucune consigne modifiable (`number`
-   remplacés par les `sensor` de `tests/fixtures/iot-viessmann-v0.2.2.yaml`).
+   remplacés par les `sensor` de `code/tests/fixtures/iot-viessmann-v0.2.2.yaml`).
    Compiler et vérifier l'avertissement `OPERATING MODE WRITES ENABLED`, et
    l'**absence** de `M2 OPERATING MODE WRITE ENABLED`.
 3. **Une seule écriture** : « Radiateurs - Mode actuel » de « Chauffage +

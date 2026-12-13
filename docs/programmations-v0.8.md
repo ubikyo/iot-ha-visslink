@@ -3,7 +3,7 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 > **Statut : implémenté et testé en simulation seulement.** L'écriture des
@@ -74,7 +74,7 @@ carte le remplace.
 
 ## 3. Configuration ESPHome
 
-Exemple complet : `examples/iot-viessmann-programmations-v0.8.yaml`.
+Exemple complet : `code/examples/iot-viessmann-programmations-v0.8.yaml`.
 
 1. Ajouter `visslink_schedule_editor` aux composants externes :
 
@@ -211,7 +211,7 @@ data:
    Utiliser une version de Home Assistant au moins aussi récente que
    l'ESPHome du firmware. Si la lecture échoue avec un message du type
    « does not support responses », mettre Home Assistant à jour.
-2. **Copier le fichier.** Copier `lovelace/visslink-schedule-card.js` dans
+2. **Copier le fichier.** Copier `code/lovelace/visslink-schedule-card.js` dans
    le dossier de configuration de Home Assistant :
 
    ```
@@ -261,7 +261,7 @@ data:
    Compagnon → Débogage → Réinitialiser le cache du frontend.
 
 Pour **voir la carte sans Home Assistant**, ouvrir
-`lovelace/visslink-schedule-card-preview.html` dans un navigateur. La page
+`code/lovelace/visslink-schedule-card-preview.html` dans un navigateur. La page
 utilise des données fictives et simule les écritures, en vue ordinateur et
 téléphone.
 

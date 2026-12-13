@@ -3,11 +3,11 @@
 > **v1.0.0 :** document historique. Les options d'autorisation (`enable_*`,
 > `allow_write`, `validated_days`), les entités « État modification / commande »
 > et les exemples intermédiaires cités ici n'existent plus. État actuel :
-> `docs/v1.0.0.md` et `examples/iot-viessmann-v1.0.0.yaml`.
+> `docs/v1.0.0.md` et `code/examples/iot-viessmann-v1.0.0.yaml`.
 
 
 Configuration :
-[`examples/iot-viessmann-essai-lecture-v0.5.yaml`](../examples/iot-viessmann-essai-lecture-v0.5.yaml).
+[`code/examples/iot-viessmann-essai-lecture-v0.5.yaml`](../code/examples/iot-viessmann-essai-lecture-v0.5.yaml).
 
 Objectif : vérifier sur la chaudière, **sans aucune écriture Optolink** :
 
@@ -34,7 +34,7 @@ demande) restent présentes, mais toute commande est refusée.
 3. Compiler sans flasher :
 
    ```sh
-   esphome compile examples/iot-viessmann-essai-lecture-v0.5.yaml
+   esphome compile code/examples/iot-viessmann-essai-lecture-v0.5.yaml
    ```
 
    Vérifier qu'aucune ligne `ENABLED` n'apparaît (ni `WRITES ENABLED`, ni
@@ -43,7 +43,7 @@ demande) restent présentes, mais toute commande est refusée.
    la durée de l'essai :
 
    ```sh
-   esphome logs examples/iot-viessmann-essai-lecture-v0.5.yaml | tee essai-v05.log
+   esphome logs code/examples/iot-viessmann-essai-lecture-v0.5.yaml | tee essai-v05.log
    ```
 
 ## 1. Délai de resynchronisation (charge)
@@ -125,7 +125,7 @@ Procédure détaillée : [`registres.md` § 6](registres.md).
 
 ## 6. Retour à la production
 
-Reflasher [`examples/iot-viessmann.yaml`](../examples/iot-viessmann.yaml),
+Reflasher [`code/examples/iot-viessmann.yaml`](../code/examples/iot-viessmann.yaml),
 puis supprimer dans Home Assistant les entités `TEST — …` devenues
 orphelines.
 
